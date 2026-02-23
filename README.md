@@ -76,18 +76,6 @@ Platforms    ██████████  Cloud-native · Multi-tenant SaaS �
 
 ---
 
-### GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kaoecoito&show_icons=true&theme=github_dark&hide_border=true&count_private=true&cache_seconds=86400)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kaoecoito&layout=compact&theme=github_dark&hide_border=true&cache_seconds=86400)
-
-</div>
-
----
-
 <div align="center">
 
 *"I started in the dial-up era. I'm still here — because technology changes, but solving problems is forever."*

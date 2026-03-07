@@ -7,6 +7,8 @@
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kaoe)
 [![Gmail](https://img.shields.io/badge/-Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kaoecto@gmail.com)
 
+[![Código na Conversa — Now on Amazon](https://img.shields.io/badge/📖%20Código%20na%20Conversa-Now%20on%20Amazon-FF9900?style=for-the-badge&logo=amazon&logoColor=white)](https://a.co/d/021sCQJW)
+
 </div>
 
 ---
@@ -64,7 +66,7 @@ Platforms    ██████████  Cloud-native · Multi-tenant SaaS �
 - 🔄 **Legacy migration** — Led migration from proprietary database (Caché) to open source (GT.M/MUMPS) and full on-premise → SaaS transition
 - 🔒 **Security & Compliance** — Led vulnerability management with LGPD compliance
 - 📱 **Mobile product** — Android numerology app published on Play Store
-- 📖 **Writing a book** — Teaching programming with AI, focused on TypeScript for beginners
+- 📖 **Published author** — [Código na Conversa](https://a.co/d/021sCQJW): teaching programming with AI, focused on TypeScript for beginners — now available on Amazon
 
 ---
 
